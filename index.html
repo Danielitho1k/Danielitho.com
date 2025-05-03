@@ -1,0 +1,307 @@
+<!DOCTYPE html><html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Danielitho - Página Oficial</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            margin: 0;
+
+            padding: 0;
+
+            background: #0f0f0f;
+
+            color: white;
+
+        }
+
+        header {
+
+            background: #1e1e1e;
+
+            padding: 20px;
+
+            text-align: center;
+
+        }
+
+        header h1 {
+
+            margin: 0;
+
+            font-size: 2.5em;
+
+        }
+
+        nav {
+
+            margin-top: 10px;
+
+        }
+
+        nav a {
+
+            color: #f39c12;
+
+            margin: 0 10px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+        }
+
+        section {
+
+            padding: 40px;
+
+            max-width: 900px;
+
+            margin: auto;
+
+        }
+
+        .music iframe, .videos iframe {
+
+            width: 100%;
+
+            height: 166px;
+
+            border: none;
+
+            margin-bottom: 20px;
+
+        }
+
+        footer {
+
+            background: #1e1e1e;
+
+            padding: 20px;
+
+            text-align: center;
+
+            margin-top: 40px;
+
+        }
+
+        .socials a {
+
+            margin: 0 10px;
+
+            color: #f39c12;
+
+            text-decoration: none;
+
+        }
+
+        .galeria-grid {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 20px;
+
+            justify-content: center;
+
+        }
+
+        .galeria-grid img {
+
+            width: 300px;
+
+            border-radius: 10px;
+
+            cursor: pointer;
+
+            transition: transform 0.3s ease;
+
+        }
+
+        .galeria-grid img:hover {
+
+            transform: scale(1.1);
+
+        }
+
+        #lightbox {
+
+            position: fixed;
+
+            top: 0;
+
+            left: 0;
+
+            width: 100%;
+
+            height: 100%;
+
+            background: rgba(0,0,0,0.8);
+
+            display: none;
+
+            justify-content: center;
+
+            align-items: center;
+
+            z-index: 1000;
+
+        }
+
+        #lightbox img {
+
+            max-width: 90%;
+
+            max-height: 80%;
+
+            border-radius: 10px;
+
+        }
+
+        .download-button {
+
+            display: inline-block;
+
+            margin-top: 20px;
+
+            padding: 10px 20px;
+
+            background: #f39c12;
+
+            color: black;
+
+            font-weight: bold;
+
+            border-radius: 5px;
+
+            text-decoration: none;
+
+        }
+
+    </style>
+
+<link type="text/css" rel="stylesheet" href="css/style.css"/>
+</head>
+
+<body><header>
+
+    <h1>Danielitho</h1>
+
+    <nav>
+
+        <a href="#bio">Biografía</a>
+
+        <a href="#music">Música</a>
+
+        <a href="#videos">Videos</a>
+
+        <a href="#galeria">Galería</a>
+
+        <a href="#contacto">Contacto</a>
+
+    </nav>
+
+</header><section id="bio">
+
+    <h2>Biografía</h2>
+
+    <p>Danielitho, nacido como Elis Alexander Cova en Carúpano, Venezuela, es un artista de rap y trap conocido por su estilo único en el Latin rap. Desde sus comienzos en 2007, ha llevado su música a nuevas alturas.</p>
+
+</section><section id="music" class="music">
+
+    <h2>Música</h2>
+
+    <p>Escucha mis últimos temas:</p>
+
+    <iframe src="https://open.spotify.com/embed/album/1invdjXXy6NSrRwpKwHzQ2?si=k-wIXWuzTnurwuI55C6Hyg" allow="encrypted-media"></iframe>
+
+    <iframe src="https://open.spotify.com/embed/album/1DuJRejkOGrP4Mic3fiqCT?si=4tNOWUxCQfewNRAzIBJegQ" allow="encrypted-media"></iframe>
+
+    <iframe src="https://open.spotify.com/embed/album/01ksgdExFDBxlZzopCLIXq?si=f06gMAHLQy2AzqpAtc5yAA" allow="encrypted-media"></iframe>
+
+    <a class="download-button" href="#">Descargar Mi Música</a>
+
+</section><section id="videos" class="videos">
+
+    <h2>Videos Destacados</h2>
+
+    <iframe src="https://www.youtube.com/embed/saUkl_bUiko?si=48aPbBeU2N5Cuj7y" allowfullscreen></iframe>
+
+    <iframe src="https://www.youtube.com/embed/wuzEJZfzaOc?si=RFVZvgFPLpXfQWzS" allowfullscreen></iframe>
+
+    <iframe src="https://www.youtube.com/embed/mPX_b9nycoU?si=KSI9VYLebCtg4JNH" allowfullscreen></iframe>
+
+    <iframe src="https://www.youtube.com/embed/LFax3j8LcJc?si=G2erfckfXV0xs2FV" allowfullscreen></iframe>
+
+</section><section id="galeria">
+
+    <h2>Galería</h2>
+
+    <p>Aquí están algunas de mis mejores fotos:</p>
+
+    <div class="galeria-grid">
+
+        <img src="https://i.pinimg.com/736x/72/d0/2a/72d02a8e7b94c097044269887d456c42.jpg" alt="Foto 1 de Danielitho" onclick="abrirLightbox(this)">
+
+        <img src="https://i.pinimg.com/474x/c8/00/0f/c8000f3bd78681710ce2d89805628c92.jpg" alt="Foto 2 de Danielitho" onclick="abrirLightbox(this)">
+
+        <img src="https://i.pinimg.com/474x/75/da/d5/75dad5d5ef1be4e0b9571e3fde73f7b8.jpg" alt="Foto 3 de Danielitho" onclick="abrirLightbox(this)">
+
+        <img src="https://i.pinimg.com/474x/02/68/3d/02683dcb60b0e395d3ed081c0d837348.jpg" alt="Foto 4 de Danielitho" onclick="abrirLightbox(this)">
+
+    </div>
+
+</section><section id="contacto">
+
+    <h2>Contacto</h2>
+
+    <p>¿Quieres colaborar o contrataciones? Escríbeme por mis redes sociales.</p>
+
+    <div class="socials">
+
+        <a href="https://instagram.com/danielitho1k" target="_blank">Instagram</a>
+
+        <a href="https://tiktok.com/@danielitho1k" target="_blank">TikTok</a>
+
+        <a href="mailto: rubirosa2k@gmail.com">Email</a>
+
+    </div>
+
+</section><footer>
+
+    &copy; 2025 Danielitho. Todos los derechos reservados.
+
+</footer><div id="lightbox" onclick="cerrarLightbox()">
+
+    <img id="lightbox-img" src="">
+
+</div><script>
+
+    function abrirLightbox(img) {
+
+        document.getElementById('lightbox-img').src = img.src;
+
+        document.getElementById('lightbox').style.display = 'flex';
+
+    }
+
+    function cerrarLightbox() {
+
+        document.getElementById('lightbox').style.display = 'none';
+
+    }
+
+</script><script type="text/javascript" src="js/script.js"></script>
+</body>
+
+</html>
